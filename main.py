@@ -359,6 +359,7 @@ def draw():
     cv.tuft(120, 902, 1.0)
     cv.tuft(912, 910, 1.0)
     cv.tuft(214, 392, 0.8)
+    cv.tuft(128, 470, 0.65)  # one last wisp on the left arm
     cv.tuft(806, 330, 0.75)
     cv.tuft(700, 512, 0.7)
     cv.tuft(322, 512, 0.7)
